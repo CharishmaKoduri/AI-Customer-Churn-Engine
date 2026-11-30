@@ -81,8 +81,8 @@ Based on the initial AI classification of 1,019 customer reviews:
 
 - **AI Sentiment:** 578 Positive, 357 Negative and 84 Neutral reviews.
 - **High Churn Risk:** 241 reviews were flagged as high risk.
-- **Medium Churn Risk:** 7 reviews were classified as medium risk.
-- **Low Churn Risk:** 771 reviews were classified as low risk.
+- **Medium Churn Risk:** 2 reviews were classified as medium risk.
+- **Low Churn Risk:** 776 reviews were classified as low risk.
 - **High-Risk Share:** Approximately 23.65% of AI-classified reviews.
 
 ### Business Value
