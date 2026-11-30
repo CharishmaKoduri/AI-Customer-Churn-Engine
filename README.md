@@ -59,3 +59,18 @@ Churn risk is an AI-estimated signal based on review language. It does not repre
 
 ### Churn Root-Cause Analysis
 ![Churn Root-Cause Analysis](screenshots/churn-root-cause-analysis.png)
+
+## System Architecture
+
+The project follows an end-to-end data analytics pipeline:
+
+```mermaid
+flowchart TD
+    A[Google Play Reviews] --> B[Python Data Collection]
+    B --> C[Data Cleaning with Pandas]
+    C --> D[AI Classification using Ollama]
+    D --> E[PostgreSQL Database]
+    E --> F[SQL Business Analysis]
+    F --> G[Power BI Dashboard]
+    G --> H[Customer Experience Insights]
+
