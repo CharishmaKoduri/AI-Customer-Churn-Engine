@@ -64,7 +64,7 @@ Churn risk is an AI-estimated signal based on review language. It does not repre
 
 The project follows an end-to-end data analytics pipeline:
 
-```mermaid
+
 flowchart TD
     A[Google Play Reviews] --> B[Python Data Collection]
     B --> C[Data Cleaning with Pandas]
