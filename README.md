@@ -51,3 +51,11 @@ Churn risk is an AI-estimated signal based on review language. It does not repre
 - PostgreSQL database integration
 - SQL-based business analysis
 - Power BI dashboard development
+
+## Dashboard Preview
+
+### Customer Experience Overview
+![Customer Experience Overview](screenshots/customer-experience-overview.png)
+
+### Churn Root-Cause Analysis
+![Churn Root-Cause Analysis](screenshots/churn-root-cause-analysis.png)
