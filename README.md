@@ -73,4 +73,21 @@ flowchart TD
     E --> F[SQL Business Analysis]
     F --> G[Power BI Dashboard]
     G --> H[Customer Experience Insights]
+## Key Analytical Findings
 
+Based on the initial AI classification of 1,019 customer reviews:
+
+- **AI Sentiment:** 578 Positive, 357 Negative and 84 Neutral reviews.
+- **High Churn Risk:** 241 reviews were flagged as high risk.
+- **Medium Churn Risk:** 7 reviews were classified as medium risk.
+- **Low Churn Risk:** 771 reviews were classified as low risk.
+- **High-Risk Share:** Approximately 23.65% of AI-classified reviews.
+
+### Business Value
+
+- Identify customer complaints that may require immediate attention.
+- Understand recurring customer experience issues.
+- Prioritize negative feedback using urgency scores.
+- Support data-driven decisions through interactive dashboards.
+
+*These are preliminary AI-generated classifications from a sample of 1,019 reviews. Churn risk is an estimated language-based signal, not verified customer churn. The results should be validated before operational use.*
