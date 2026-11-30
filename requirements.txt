@@ -1,0 +1,9 @@
+
+pandas
+numpy
+google-play-scraper
+ollama
+pydantic
+python-dotenv
+sqlalchemy
+psycopg[binary]

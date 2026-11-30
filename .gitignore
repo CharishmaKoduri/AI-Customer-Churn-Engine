@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+*.log
+
+# AI classification cache
+data/processed/classification_cache.jsonl
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Customer review datasets
+data/raw/*.csv
+data/processed/*.csv
+data/processed/classification_cache.jsonl
